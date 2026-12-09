@@ -1,0 +1,28 @@
+Command line:
+   tb_spi_sched_isim_beh.exe
+     -simmode  gui
+     -simrunnum  0
+     -socket  46932
+
+Thu Nov 26 02:00:25 2026
+
+
+ Elaboration Time: 0.03 sec
+
+ Current Memory Usage: 198.595 Meg
+
+ Total Signals          : 24
+ Total Nets             : 48
+ Total Signal Drivers   : 16
+ Total Blocks           : 3
+ Total Primitive Blocks : 2
+ Total Processes        : 30
+ Total Traceable Variables  : 65
+ Total Scalar Nets and Variables : 693
+
+ Total Simulation Time: 0.05 sec
+
+ Current Memory Usage: 276.193 Meg
+
+Thu Nov 26 02:01:00 2026
+

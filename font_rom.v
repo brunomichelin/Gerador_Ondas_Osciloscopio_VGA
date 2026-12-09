@@ -1,0 +1,242 @@
+`timescale 1ns / 1ps
+// Arquivo GERADO por gen_tables.py -- nao edite a mao.
+// Fonte 8x8 (glifo 5x7). code: 0-9 digitos, 10 espaco, 11 '=', 12 A, 13 B, 14 D,
+// 15 E, 16 F, 17 H, 18 I, 19 L, 20 N, 21 O, 22 Q, 23 R, 24 S, 25 T, 26 U, 27 Z.
+// bits[7] = pixel mais a esquerda. Combinacional.
+module font_rom(
+    input      [4:0] code,
+    input      [2:0] row,
+    output reg [7:0] bits
+    );
+
+    always @(*) begin
+        case ({code, row})
+            8'd0: bits = 8'h38;   // 0 linha 0
+            8'd1: bits = 8'h44;   // 0 linha 1
+            8'd2: bits = 8'h4C;   // 0 linha 2
+            8'd3: bits = 8'h54;   // 0 linha 3
+            8'd4: bits = 8'h64;   // 0 linha 4
+            8'd5: bits = 8'h44;   // 0 linha 5
+            8'd6: bits = 8'h38;   // 0 linha 6
+            8'd7: bits = 8'h00;   // 0 linha 7
+            8'd8: bits = 8'h10;   // 1 linha 0
+            8'd9: bits = 8'h30;   // 1 linha 1
+            8'd10: bits = 8'h10;   // 1 linha 2
+            8'd11: bits = 8'h10;   // 1 linha 3
+            8'd12: bits = 8'h10;   // 1 linha 4
+            8'd13: bits = 8'h10;   // 1 linha 5
+            8'd14: bits = 8'h38;   // 1 linha 6
+            8'd15: bits = 8'h00;   // 1 linha 7
+            8'd16: bits = 8'h38;   // 2 linha 0
+            8'd17: bits = 8'h44;   // 2 linha 1
+            8'd18: bits = 8'h04;   // 2 linha 2
+            8'd19: bits = 8'h08;   // 2 linha 3
+            8'd20: bits = 8'h10;   // 2 linha 4
+            8'd21: bits = 8'h20;   // 2 linha 5
+            8'd22: bits = 8'h7C;   // 2 linha 6
+            8'd23: bits = 8'h00;   // 2 linha 7
+            8'd24: bits = 8'h7C;   // 3 linha 0
+            8'd25: bits = 8'h08;   // 3 linha 1
+            8'd26: bits = 8'h10;   // 3 linha 2
+            8'd27: bits = 8'h08;   // 3 linha 3
+            8'd28: bits = 8'h04;   // 3 linha 4
+            8'd29: bits = 8'h44;   // 3 linha 5
+            8'd30: bits = 8'h38;   // 3 linha 6
+            8'd31: bits = 8'h00;   // 3 linha 7
+            8'd32: bits = 8'h08;   // 4 linha 0
+            8'd33: bits = 8'h18;   // 4 linha 1
+            8'd34: bits = 8'h28;   // 4 linha 2
+            8'd35: bits = 8'h48;   // 4 linha 3
+            8'd36: bits = 8'h7C;   // 4 linha 4
+            8'd37: bits = 8'h08;   // 4 linha 5
+            8'd38: bits = 8'h08;   // 4 linha 6
+            8'd39: bits = 8'h00;   // 4 linha 7
+            8'd40: bits = 8'h7C;   // 5 linha 0
+            8'd41: bits = 8'h40;   // 5 linha 1
+            8'd42: bits = 8'h78;   // 5 linha 2
+            8'd43: bits = 8'h04;   // 5 linha 3
+            8'd44: bits = 8'h04;   // 5 linha 4
+            8'd45: bits = 8'h44;   // 5 linha 5
+            8'd46: bits = 8'h38;   // 5 linha 6
+            8'd47: bits = 8'h00;   // 5 linha 7
+            8'd48: bits = 8'h18;   // 6 linha 0
+            8'd49: bits = 8'h20;   // 6 linha 1
+            8'd50: bits = 8'h40;   // 6 linha 2
+            8'd51: bits = 8'h78;   // 6 linha 3
+            8'd52: bits = 8'h44;   // 6 linha 4
+            8'd53: bits = 8'h44;   // 6 linha 5
+            8'd54: bits = 8'h38;   // 6 linha 6
+            8'd55: bits = 8'h00;   // 6 linha 7
+            8'd56: bits = 8'h7C;   // 7 linha 0
+            8'd57: bits = 8'h04;   // 7 linha 1
+            8'd58: bits = 8'h08;   // 7 linha 2
+            8'd59: bits = 8'h10;   // 7 linha 3
+            8'd60: bits = 8'h20;   // 7 linha 4
+            8'd61: bits = 8'h20;   // 7 linha 5
+            8'd62: bits = 8'h20;   // 7 linha 6
+            8'd63: bits = 8'h00;   // 7 linha 7
+            8'd64: bits = 8'h38;   // 8 linha 0
+            8'd65: bits = 8'h44;   // 8 linha 1
+            8'd66: bits = 8'h44;   // 8 linha 2
+            8'd67: bits = 8'h38;   // 8 linha 3
+            8'd68: bits = 8'h44;   // 8 linha 4
+            8'd69: bits = 8'h44;   // 8 linha 5
+            8'd70: bits = 8'h38;   // 8 linha 6
+            8'd71: bits = 8'h00;   // 8 linha 7
+            8'd72: bits = 8'h38;   // 9 linha 0
+            8'd73: bits = 8'h44;   // 9 linha 1
+            8'd74: bits = 8'h44;   // 9 linha 2
+            8'd75: bits = 8'h3C;   // 9 linha 3
+            8'd76: bits = 8'h04;   // 9 linha 4
+            8'd77: bits = 8'h08;   // 9 linha 5
+            8'd78: bits = 8'h30;   // 9 linha 6
+            8'd79: bits = 8'h00;   // 9 linha 7
+            8'd80: bits = 8'h00;   // ' ' linha 0
+            8'd81: bits = 8'h00;   // ' ' linha 1
+            8'd82: bits = 8'h00;   // ' ' linha 2
+            8'd83: bits = 8'h00;   // ' ' linha 3
+            8'd84: bits = 8'h00;   // ' ' linha 4
+            8'd85: bits = 8'h00;   // ' ' linha 5
+            8'd86: bits = 8'h00;   // ' ' linha 6
+            8'd87: bits = 8'h00;   // ' ' linha 7
+            8'd88: bits = 8'h00;   // '=' linha 0
+            8'd89: bits = 8'h00;   // '=' linha 1
+            8'd90: bits = 8'h7C;   // '=' linha 2
+            8'd91: bits = 8'h00;   // '=' linha 3
+            8'd92: bits = 8'h7C;   // '=' linha 4
+            8'd93: bits = 8'h00;   // '=' linha 5
+            8'd94: bits = 8'h00;   // '=' linha 6
+            8'd95: bits = 8'h00;   // '=' linha 7
+            8'd96: bits = 8'h38;   // A linha 0
+            8'd97: bits = 8'h44;   // A linha 1
+            8'd98: bits = 8'h44;   // A linha 2
+            8'd99: bits = 8'h7C;   // A linha 3
+            8'd100: bits = 8'h44;   // A linha 4
+            8'd101: bits = 8'h44;   // A linha 5
+            8'd102: bits = 8'h44;   // A linha 6
+            8'd103: bits = 8'h00;   // A linha 7
+            8'd104: bits = 8'h78;   // B linha 0
+            8'd105: bits = 8'h44;   // B linha 1
+            8'd106: bits = 8'h44;   // B linha 2
+            8'd107: bits = 8'h78;   // B linha 3
+            8'd108: bits = 8'h44;   // B linha 4
+            8'd109: bits = 8'h44;   // B linha 5
+            8'd110: bits = 8'h78;   // B linha 6
+            8'd111: bits = 8'h00;   // B linha 7
+            8'd112: bits = 8'h78;   // D linha 0
+            8'd113: bits = 8'h44;   // D linha 1
+            8'd114: bits = 8'h44;   // D linha 2
+            8'd115: bits = 8'h44;   // D linha 3
+            8'd116: bits = 8'h44;   // D linha 4
+            8'd117: bits = 8'h44;   // D linha 5
+            8'd118: bits = 8'h78;   // D linha 6
+            8'd119: bits = 8'h00;   // D linha 7
+            8'd120: bits = 8'h7C;   // E linha 0
+            8'd121: bits = 8'h40;   // E linha 1
+            8'd122: bits = 8'h40;   // E linha 2
+            8'd123: bits = 8'h78;   // E linha 3
+            8'd124: bits = 8'h40;   // E linha 4
+            8'd125: bits = 8'h40;   // E linha 5
+            8'd126: bits = 8'h7C;   // E linha 6
+            8'd127: bits = 8'h00;   // E linha 7
+            8'd128: bits = 8'h7C;   // F linha 0
+            8'd129: bits = 8'h40;   // F linha 1
+            8'd130: bits = 8'h40;   // F linha 2
+            8'd131: bits = 8'h78;   // F linha 3
+            8'd132: bits = 8'h40;   // F linha 4
+            8'd133: bits = 8'h40;   // F linha 5
+            8'd134: bits = 8'h40;   // F linha 6
+            8'd135: bits = 8'h00;   // F linha 7
+            8'd136: bits = 8'h44;   // H linha 0
+            8'd137: bits = 8'h44;   // H linha 1
+            8'd138: bits = 8'h44;   // H linha 2
+            8'd139: bits = 8'h7C;   // H linha 3
+            8'd140: bits = 8'h44;   // H linha 4
+            8'd141: bits = 8'h44;   // H linha 5
+            8'd142: bits = 8'h44;   // H linha 6
+            8'd143: bits = 8'h00;   // H linha 7
+            8'd144: bits = 8'h38;   // I linha 0
+            8'd145: bits = 8'h10;   // I linha 1
+            8'd146: bits = 8'h10;   // I linha 2
+            8'd147: bits = 8'h10;   // I linha 3
+            8'd148: bits = 8'h10;   // I linha 4
+            8'd149: bits = 8'h10;   // I linha 5
+            8'd150: bits = 8'h38;   // I linha 6
+            8'd151: bits = 8'h00;   // I linha 7
+            8'd152: bits = 8'h40;   // L linha 0
+            8'd153: bits = 8'h40;   // L linha 1
+            8'd154: bits = 8'h40;   // L linha 2
+            8'd155: bits = 8'h40;   // L linha 3
+            8'd156: bits = 8'h40;   // L linha 4
+            8'd157: bits = 8'h40;   // L linha 5
+            8'd158: bits = 8'h7C;   // L linha 6
+            8'd159: bits = 8'h00;   // L linha 7
+            8'd160: bits = 8'h44;   // N linha 0
+            8'd161: bits = 8'h64;   // N linha 1
+            8'd162: bits = 8'h54;   // N linha 2
+            8'd163: bits = 8'h4C;   // N linha 3
+            8'd164: bits = 8'h44;   // N linha 4
+            8'd165: bits = 8'h44;   // N linha 5
+            8'd166: bits = 8'h44;   // N linha 6
+            8'd167: bits = 8'h00;   // N linha 7
+            8'd168: bits = 8'h38;   // O linha 0
+            8'd169: bits = 8'h44;   // O linha 1
+            8'd170: bits = 8'h44;   // O linha 2
+            8'd171: bits = 8'h44;   // O linha 3
+            8'd172: bits = 8'h44;   // O linha 4
+            8'd173: bits = 8'h44;   // O linha 5
+            8'd174: bits = 8'h38;   // O linha 6
+            8'd175: bits = 8'h00;   // O linha 7
+            8'd176: bits = 8'h38;   // Q linha 0
+            8'd177: bits = 8'h44;   // Q linha 1
+            8'd178: bits = 8'h44;   // Q linha 2
+            8'd179: bits = 8'h44;   // Q linha 3
+            8'd180: bits = 8'h54;   // Q linha 4
+            8'd181: bits = 8'h48;   // Q linha 5
+            8'd182: bits = 8'h34;   // Q linha 6
+            8'd183: bits = 8'h00;   // Q linha 7
+            8'd184: bits = 8'h78;   // R linha 0
+            8'd185: bits = 8'h44;   // R linha 1
+            8'd186: bits = 8'h44;   // R linha 2
+            8'd187: bits = 8'h78;   // R linha 3
+            8'd188: bits = 8'h50;   // R linha 4
+            8'd189: bits = 8'h48;   // R linha 5
+            8'd190: bits = 8'h44;   // R linha 6
+            8'd191: bits = 8'h00;   // R linha 7
+            8'd192: bits = 8'h3C;   // S linha 0
+            8'd193: bits = 8'h40;   // S linha 1
+            8'd194: bits = 8'h40;   // S linha 2
+            8'd195: bits = 8'h38;   // S linha 3
+            8'd196: bits = 8'h04;   // S linha 4
+            8'd197: bits = 8'h04;   // S linha 5
+            8'd198: bits = 8'h78;   // S linha 6
+            8'd199: bits = 8'h00;   // S linha 7
+            8'd200: bits = 8'h7C;   // T linha 0
+            8'd201: bits = 8'h10;   // T linha 1
+            8'd202: bits = 8'h10;   // T linha 2
+            8'd203: bits = 8'h10;   // T linha 3
+            8'd204: bits = 8'h10;   // T linha 4
+            8'd205: bits = 8'h10;   // T linha 5
+            8'd206: bits = 8'h10;   // T linha 6
+            8'd207: bits = 8'h00;   // T linha 7
+            8'd208: bits = 8'h44;   // U linha 0
+            8'd209: bits = 8'h44;   // U linha 1
+            8'd210: bits = 8'h44;   // U linha 2
+            8'd211: bits = 8'h44;   // U linha 3
+            8'd212: bits = 8'h44;   // U linha 4
+            8'd213: bits = 8'h44;   // U linha 5
+            8'd214: bits = 8'h38;   // U linha 6
+            8'd215: bits = 8'h00;   // U linha 7
+            8'd216: bits = 8'h7C;   // Z linha 0
+            8'd217: bits = 8'h04;   // Z linha 1
+            8'd218: bits = 8'h08;   // Z linha 2
+            8'd219: bits = 8'h10;   // Z linha 3
+            8'd220: bits = 8'h20;   // Z linha 4
+            8'd221: bits = 8'h40;   // Z linha 5
+            8'd222: bits = 8'h7C;   // Z linha 6
+            8'd223: bits = 8'h00;   // Z linha 7
+            default: bits = 8'h00;
+        endcase
+    end
+
+endmodule

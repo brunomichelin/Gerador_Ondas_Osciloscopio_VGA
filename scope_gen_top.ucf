@@ -1,0 +1,57 @@
+# Gerador de sinais + osciloscopio - Spartan-3E Starter Board (XC3S500E-FG320)
+# Pinos conferidos no manual UG230 (v1.0).
+
+# Clock 50 MHz
+NET "clk" LOC = "C9" | IOSTANDARD = LVCMOS33 ;
+NET "clk" PERIOD = 20.0ns HIGH 40%;
+
+# Chaves deslizantes
+NET "sw<0>" LOC = "L13" | IOSTANDARD = LVTTL | PULLUP ;
+NET "sw<1>" LOC = "L14" | IOSTANDARD = LVTTL | PULLUP ;
+NET "sw<2>" LOC = "H18" | IOSTANDARD = LVTTL | PULLUP ;
+NET "sw<3>" LOC = "N17" | IOSTANDARD = LVTTL | PULLUP ;
+
+# Botoes
+NET "btn_east"  LOC = "H13" | IOSTANDARD = LVTTL | PULLDOWN ;
+NET "btn_north" LOC = "V4"  | IOSTANDARD = LVTTL | PULLDOWN ;
+NET "btn_south" LOC = "K17" | IOSTANDARD = LVTTL | PULLDOWN ;
+NET "btn_west"  LOC = "D18" | IOSTANDARD = LVTTL | PULLDOWN ;
+
+# Encoder rotativo
+NET "rot_a"      LOC = "K18" | IOSTANDARD = LVTTL | PULLUP ;
+NET "rot_b"      LOC = "G18" | IOSTANDARD = LVTTL | PULLUP ;
+NET "rot_center" LOC = "V16" | IOSTANDARD = LVTTL | PULLDOWN ;
+
+# LEDs
+NET "led<0>" LOC = "F12" | IOSTANDARD = LVTTL | SLEW = SLOW | DRIVE = 8 ;
+NET "led<1>" LOC = "E12" | IOSTANDARD = LVTTL | SLEW = SLOW | DRIVE = 8 ;
+NET "led<2>" LOC = "E11" | IOSTANDARD = LVTTL | SLEW = SLOW | DRIVE = 8 ;
+NET "led<3>" LOC = "F11" | IOSTANDARD = LVTTL | SLEW = SLOW | DRIVE = 8 ;
+NET "led<4>" LOC = "C11" | IOSTANDARD = LVTTL | SLEW = SLOW | DRIVE = 8 ;
+NET "led<5>" LOC = "D11" | IOSTANDARD = LVTTL | SLEW = SLOW | DRIVE = 8 ;
+NET "led<6>" LOC = "E9"  | IOSTANDARD = LVTTL | SLEW = SLOW | DRIVE = 8 ;
+NET "led<7>" LOC = "F9"  | IOSTANDARD = LVTTL | SLEW = SLOW | DRIVE = 8 ;
+
+# VGA (1 bit por cor)
+NET "vga_red"   LOC = "H14" | IOSTANDARD = LVTTL | DRIVE = 8 | SLEW = FAST ;
+NET "vga_green" LOC = "H15" | IOSTANDARD = LVTTL | DRIVE = 8 | SLEW = FAST ;
+NET "vga_blue"  LOC = "G15" | IOSTANDARD = LVTTL | DRIVE = 8 | SLEW = FAST ;
+NET "vga_hsync" LOC = "F15" | IOSTANDARD = LVTTL | DRIVE = 8 | SLEW = FAST ;
+NET "vga_vsync" LOC = "F14" | IOSTANDARD = LVTTL | DRIVE = 8 | SLEW = FAST ;
+
+# Barramento SPI compartilhado (DAC, ADC, pre-amplificador)
+NET "spi_sck"  LOC = "U16" | IOSTANDARD = LVCMOS33 | SLEW = SLOW | DRIVE = 8 ;
+NET "spi_mosi" LOC = "T4"  | IOSTANDARD = LVCMOS33 | SLEW = SLOW | DRIVE = 6 ;
+NET "spi_miso" LOC = "N10" | IOSTANDARD = LVCMOS33 ;
+
+# Chip selects e controles
+NET "dac_cs"   LOC = "N8"  | IOSTANDARD = LVCMOS33 | SLEW = SLOW | DRIVE = 6 ;
+NET "dac_clr"  LOC = "P8"  | IOSTANDARD = LVCMOS33 | SLEW = SLOW | DRIVE = 6 ;
+NET "amp_cs"   LOC = "N7"  | IOSTANDARD = LVCMOS33 | SLEW = SLOW | DRIVE = 6 ;
+NET "amp_shdn" LOC = "P7"  | IOSTANDARD = LVCMOS33 | SLEW = SLOW | DRIVE = 6 ;
+NET "ad_conv"  LOC = "P11" | IOSTANDARD = LVCMOS33 | SLEW = SLOW | DRIVE = 6 ;
+
+# Outros dispositivos do barramento SPI, mantidos desabilitados (nivel alto)
+NET "spi_ss_b" LOC = "U3"  | IOSTANDARD = LVCMOS33 | SLEW = SLOW | DRIVE = 6 ;
+NET "sf_ce0"   LOC = "D16" | IOSTANDARD = LVCMOS33 | SLEW = SLOW | DRIVE = 6 ;
+# FPGA_INIT_B (PROM de configuracao) nao e controlado: o pino nao foi confirmado no manual.

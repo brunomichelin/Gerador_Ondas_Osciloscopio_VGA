@@ -1,0 +1,5 @@
+verilog isim_temp "sine_rom.v"
+verilog isim_temp "arb_rom.v"
+verilog isim_temp "wave_gen.v"
+verilog isim_temp "tb_wave_gen.v"
+verilog isim_temp "/opt/Xilinx/14.7/ISE_DS/ISE//verilog/src/glbl.v"

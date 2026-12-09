@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<generated_project xmlns="http://www.xilinx.com/XMLSchema" xmlns:xil_pn="http://www.xilinx.com/XMLSchema">
+
+  <!--                                                          -->
+
+  <!--             For tool use only. Do not edit.              -->
+
+  <!--                                                          -->
+
+  <!-- ProjectNavigator created generated project file.         -->
+
+  <!-- For use in tracking generated file and other information -->
+
+  <!-- allowing preservation of process status.                 -->
+
+  <!--                                                          -->
+
+  <!-- Copyright (c) 1995-2013 Xilinx, Inc.  All rights reserved. -->
+
+  <version xmlns="http://www.xilinx.com/XMLSchema">11.1</version>
+
+  <sourceproject xmlns="http://www.xilinx.com/XMLSchema" xil_pn:fileType="FILE_XISE" xil_pn:name="Gerador_Ondas_Osciloscopio_VGA.xise"/>
+
+  <files xmlns="http://www.xilinx.com/XMLSchema">
+    <file xil_pn:fileType="FILE_DIRECTORY" xil_pn:name="_ngo"/>
+    <file xil_pn:fileType="FILE_XMSGS" xil_pn:name="_xmsgs/bitgen.xmsgs"/>
+    <file xil_pn:fileType="FILE_XMSGS" xil_pn:name="_xmsgs/map.xmsgs"/>
+    <file xil_pn:fileType="FILE_XMSGS" xil_pn:name="_xmsgs/ngdbuild.xmsgs"/>
+    <file xil_pn:fileType="FILE_XMSGS" xil_pn:name="_xmsgs/par.xmsgs"/>
+    <file xil_pn:fileType="FILE_XMSGS" xil_pn:name="_xmsgs/trce.xmsgs"/>
+    <file xil_pn:fileType="FILE_XMSGS" xil_pn:name="_xmsgs/xst.xmsgs"/>
+    <file xil_pn:fileType="FILE_LOG" xil_pn:name="fuse.log"/>
+    <file xil_pn:fileType="FILE_DIRECTORY" xil_pn:name="isim"/>
+    <file xil_pn:branch="BehavioralSim" xil_pn:fileType="FILE_CMD" xil_pn:name="isim.cmd"/>
+    <file xil_pn:branch="BehavioralSim" xil_pn:fileType="FILE_LOG" xil_pn:name="isim.log"/>
+    <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_BITGEN_REPORT" xil_pn:name="scope_gen_top.bgn" xil_pn:subbranch="FPGAConfiguration"/>
+    <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_BIT" xil_pn:name="scope_gen_top.bit" xil_pn:subbranch="FPGAConfiguration"/>
+    <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_NGDBUILD_LOG" xil_pn:name="scope_gen_top.bld"/>
+    <file xil_pn:fileType="FILE_CMD_LOG" xil_pn:name="scope_gen_top.cmd_log"/>
+    <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_BITGEN_DRC" xil_pn:name="scope_gen_top.drc" xil_pn:subbranch="FPGAConfiguration"/>
+    <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_LSO" xil_pn:name="scope_gen_top.lso"/>
+    <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_NCD" xil_pn:name="scope_gen_top.ncd" xil_pn:subbranch="Par"/>
+    <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_NGC" xil_pn:name="scope_gen_top.ngc"/>
+    <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_NGD" xil_pn:name="scope_gen_top.ngd"/>
+    <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_NGR" xil_pn:name="scope_gen_top.ngr"/>
+    <file xil_pn:fileType="FILE_PAD_MISC" xil_pn:name="scope_gen_top.pad"/>
+    <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_PAR_REPORT" xil_pn:name="scope_gen_top.par" xil_pn:subbranch="Par"/>
+    <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_PCF" xil_pn:name="scope_gen_top.pcf" xil_pn:subbranch="Map"/>
+    <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_XST_PROJECT" xil_pn:name="scope_gen_top.prj"/>
+    <file xil_pn:fileType="FILE_TRCE_MISC" xil_pn:name="scope_gen_top.ptwx"/>
+    <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_XST_STX" xil_pn:name="scope_gen_top.stx"/>
+    <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_XST_REPORT" xil_pn:name="scope_gen_top.syr"/>
+    <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_TIMING_TXT_REPORT" xil_pn:name="scope_gen_top.twr" xil_pn:subbranch="Par"/>
+    <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_TIMING_XML_REPORT" xil_pn:name="scope_gen_top.twx" xil_pn:subbranch="Par"/>
+    <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_UNROUTES" xil_pn:name="scope_gen_top.unroutes" xil_pn:subbranch="Par"/>
+    <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_BITGEN_REPORT" xil_pn:name="scope_gen_top.ut" xil_pn:subbranch="FPGAConfiguration"/>
+    <file xil_pn:fileType="FILE_XPI" xil_pn:name="scope_gen_top.xpi"/>
+    <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_XST" xil_pn:name="scope_gen_top.xst"/>
+    <file xil_pn:fileType="FILE_HTML" xil_pn:name="scope_gen_top_envsettings.html"/>
+    <file xil_pn:fileType="FILE_NCD" xil_pn:name="scope_gen_top_guide.ncd" xil_pn:origination="imported"/>
+    <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_MAP_REPORT" xil_pn:name="scope_gen_top_map.map" xil_pn:subbranch="Map"/>
+    <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_MAP_REPORT" xil_pn:name="scope_gen_top_map.mrp" xil_pn:subbranch="Map"/>
+    <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_NCD" xil_pn:name="scope_gen_top_map.ncd" xil_pn:subbranch="Map"/>
+    <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_NGM" xil_pn:name="scope_gen_top_map.ngm" xil_pn:subbranch="Map"/>
+    <file xil_pn:fileType="FILE_XRPT" xil_pn:name="scope_gen_top_map.xrpt"/>
+    <file xil_pn:fileType="FILE_XRPT" xil_pn:name="scope_gen_top_ngdbuild.xrpt"/>
+    <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_PAD_EXCEL_REPORT" xil_pn:name="scope_gen_top_pad.csv" xil_pn:subbranch="Par"/>
+    <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_PAD_TXT_REPORT" xil_pn:name="scope_gen_top_pad.txt" xil_pn:subbranch="Par"/>
+    <file xil_pn:fileType="FILE_XRPT" xil_pn:name="scope_gen_top_par.xrpt"/>
+    <file xil_pn:fileType="FILE_HTML" xil_pn:name="scope_gen_top_summary.html"/>
+    <file xil_pn:fileType="FILE_FITTER_REPORT" xil_pn:name="scope_gen_top_summary.xml"/>
+    <file xil_pn:fileType="FILE_WEBTALK" xil_pn:name="scope_gen_top_usage.xml"/>
+    <file xil_pn:fileType="FILE_XRPT" xil_pn:name="scope_gen_top_xst.xrpt"/>
+    <file xil_pn:fileType="FILE_XST_PROJECT" xil_pn:name="tb_spi_sched_beh.prj"/>
+    <file xil_pn:branch="BehavioralSim" xil_pn:fileType="FILE_ISIM_EXE" xil_pn:name="tb_spi_sched_isim_beh.exe"/>
+    <file xil_pn:fileType="FILE_ISIM_MISC" xil_pn:name="tb_spi_sched_isim_beh.wdb"/>
+    <file xil_pn:fileType="FILE_XST_PROJECT" xil_pn:name="tb_spi_sched_stx_beh.prj"/>
+    <file xil_pn:fileType="FILE_XST_PROJECT" xil_pn:name="tb_wave_gen_stx_beh.prj"/>
+    <file xil_pn:fileType="FILE_LOG" xil_pn:name="webtalk.log"/>
+    <file xil_pn:fileType="FILE_FITTER_REPORT" xil_pn:name="webtalk_pn.xml"/>
+    <file xil_pn:branch="BehavioralSim" xil_pn:fileType="FILE_INI" xil_pn:name="xilinxsim.ini"/>
+    <file xil_pn:fileType="FILE_DIRECTORY" xil_pn:name="xlnx_auto_0_xdb"/>
+    <file xil_pn:fileType="FILE_DIRECTORY" xil_pn:name="xst"/>
+  </files>
+
+  <transforms xmlns="http://www.xilinx.com/XMLSchema">
+    <transform xil_pn:end_ts="1795658419" xil_pn:name="TRAN_copyInitialToAbstractSimulation" xil_pn:start_ts="1795658419">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+    </transform>
+    <transform xil_pn:end_ts="1795658419" xil_pn:in_ck="4928192662763902822" xil_pn:name="TRAN_copyAbstractToPostAbstractSimulation" xil_pn:start_ts="1795658419">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+      <outfile xil_pn:name="arb_rom.v"/>
+      <outfile xil_pn:name="bin2bcd13.v"/>
+      <outfile xil_pn:name="btn_pulse.v"/>
+      <outfile xil_pn:name="font_rom.v"/>
+      <outfile xil_pn:name="rot_dec.v"/>
+      <outfile xil_pn:name="scope_capture.v"/>
+      <outfile xil_pn:name="scope_gen_top.v"/>
+      <outfile xil_pn:name="scope_ram.v"/>
+      <outfile xil_pn:name="sine_rom.v"/>
+      <outfile xil_pn:name="spi_sched.v"/>
+      <outfile xil_pn:name="tb_spi_sched.v"/>
+      <outfile xil_pn:name="tb_wave_gen.v"/>
+      <outfile xil_pn:name="vga_scope.v"/>
+      <outfile xil_pn:name="wave_gen.v"/>
+    </transform>
+    <transform xil_pn:end_ts="1795658422" xil_pn:name="TRAN_xawsToSimhdl" xil_pn:prop_ck="5806541552258075380" xil_pn:start_ts="1795658422">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+      <status xil_pn:value="OutOfDateForProperties"/>
+    </transform>
+    <transform xil_pn:end_ts="1795658422" xil_pn:name="TRAN_schematicsToHdlSim" xil_pn:prop_ck="-3207527004225769994" xil_pn:start_ts="1795658422">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+      <status xil_pn:value="OutOfDateForProperties"/>
+    </transform>
+    <transform xil_pn:end_ts="1795658422" xil_pn:name="TRAN_regenerateCoresSim" xil_pn:prop_ck="-3713477272687264870" xil_pn:start_ts="1795658422">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+    </transform>
+    <transform xil_pn:end_ts="1795658422" xil_pn:in_ck="4928192662763902822" xil_pn:name="TRAN_copyPostAbstractToPreSimulation" xil_pn:start_ts="1795658422">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+      <status xil_pn:value="OutOfDateForPredecessor"/>
+      <outfile xil_pn:name="arb_rom.v"/>
+      <outfile xil_pn:name="bin2bcd13.v"/>
+      <outfile xil_pn:name="btn_pulse.v"/>
+      <outfile xil_pn:name="font_rom.v"/>
+      <outfile xil_pn:name="rot_dec.v"/>
+      <outfile xil_pn:name="scope_capture.v"/>
+      <outfile xil_pn:name="scope_gen_top.v"/>
+      <outfile xil_pn:name="scope_ram.v"/>
+      <outfile xil_pn:name="sine_rom.v"/>
+      <outfile xil_pn:name="spi_sched.v"/>
+      <outfile xil_pn:name="tb_spi_sched.v"/>
+      <outfile xil_pn:name="tb_wave_gen.v"/>
+      <outfile xil_pn:name="vga_scope.v"/>
+      <outfile xil_pn:name="wave_gen.v"/>
+    </transform>
+    <transform xil_pn:end_ts="1795658423" xil_pn:in_ck="4928192662763902822" xil_pn:name="TRAN_ISimulateBehavioralModelRunFuse" xil_pn:prop_ck="-899147948103335565" xil_pn:start_ts="1795658422">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+      <status xil_pn:value="OutOfDateForInputs"/>
+      <status xil_pn:value="OutOfDateForProperties"/>
+      <status xil_pn:value="OutOfDateForPredecessor"/>
+      <status xil_pn:value="OutOfDateForOutputs"/>
+      <status xil_pn:value="OutputChanged"/>
+      <status xil_pn:value="OutputRemoved"/>
+      <outfile xil_pn:name="fuse.log"/>
+      <outfile xil_pn:name="isim"/>
+      <outfile xil_pn:name="tb_spi_sched_isim_beh.exe"/>
+      <outfile xil_pn:name="xilinxsim.ini"/>
+    </transform>
+    <transform xil_pn:end_ts="1795658424" xil_pn:in_ck="-8811559195684887146" xil_pn:name="TRAN_ISimulateBehavioralModel" xil_pn:prop_ck="-2643413798484624000" xil_pn:start_ts="1795658423">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+      <status xil_pn:value="OutOfDateForProperties"/>
+      <status xil_pn:value="OutOfDateForPredecessor"/>
+      <status xil_pn:value="OutOfDateForOutputs"/>
+      <status xil_pn:value="OutputChanged"/>
+      <status xil_pn:value="OutputRemoved"/>
+      <outfile xil_pn:name="isim.cmd"/>
+      <outfile xil_pn:name="isim.log"/>
+    </transform>
+    <transform xil_pn:end_ts="1795657859" xil_pn:name="TRAN_copyInitialToXSTAbstractSynthesis" xil_pn:start_ts="1795657859">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+    </transform>
+    <transform xil_pn:end_ts="1795657859" xil_pn:name="TRAN_schematicsToHdl" xil_pn:prop_ck="2482825207934122836" xil_pn:start_ts="1795657859">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+    </transform>
+    <transform xil_pn:end_ts="1795657859" xil_pn:name="TRAN_regenerateCores" xil_pn:prop_ck="-3713477272687264870" xil_pn:start_ts="1795657859">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+    </transform>
+    <transform xil_pn:end_ts="1795657859" xil_pn:name="TRAN_SubProjectAbstractToPreProxy" xil_pn:start_ts="1795657859">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+    </transform>
+    <transform xil_pn:end_ts="1795657859" xil_pn:name="TRAN_xawsTohdl" xil_pn:prop_ck="-8167063045753746542" xil_pn:start_ts="1795657859">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+    </transform>
+    <transform xil_pn:end_ts="1795657859" xil_pn:name="TRAN_SubProjectPreToStructuralProxy" xil_pn:prop_ck="-3893270297158069842" xil_pn:start_ts="1795657859">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+    </transform>
+    <transform xil_pn:end_ts="1795657859" xil_pn:name="TRAN_platgen" xil_pn:prop_ck="-8924518430624005340" xil_pn:start_ts="1795657859">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+    </transform>
+    <transform xil_pn:end_ts="1795744296" xil_pn:in_ck="4928192662763902822" xil_pn:name="TRANEXT_xstsynthesize_spartan3e" xil_pn:prop_ck="-7266715434551375177" xil_pn:start_ts="1795744287">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="WarningsGenerated"/>
+      <status xil_pn:value="ReadyToRun"/>
+      <status xil_pn:value="OutOfDateForOutputs"/>
+      <status xil_pn:value="OutputChanged"/>
+      <outfile xil_pn:name="_xmsgs/xst.xmsgs"/>
+      <outfile xil_pn:name="scope_gen_top.lso"/>
+      <outfile xil_pn:name="scope_gen_top.ngc"/>
+      <outfile xil_pn:name="scope_gen_top.ngr"/>
+      <outfile xil_pn:name="scope_gen_top.prj"/>
+      <outfile xil_pn:name="scope_gen_top.stx"/>
+      <outfile xil_pn:name="scope_gen_top.syr"/>
+      <outfile xil_pn:name="scope_gen_top.xst"/>
+      <outfile xil_pn:name="scope_gen_top_xst.xrpt"/>
+      <outfile xil_pn:name="webtalk_pn.xml"/>
+      <outfile xil_pn:name="xst"/>
+    </transform>
+    <transform xil_pn:end_ts="1795657872" xil_pn:in_ck="-8055652893350218863" xil_pn:name="TRAN_compileBCD2" xil_pn:prop_ck="4155181418665098119" xil_pn:start_ts="1795657872">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+    </transform>
+    <transform xil_pn:end_ts="1795744299" xil_pn:in_ck="7700839033660836156" xil_pn:name="TRANEXT_ngdbuild_FPGA" xil_pn:prop_ck="5703979014062028423" xil_pn:start_ts="1795744296">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+      <outfile xil_pn:name="_ngo"/>
+      <outfile xil_pn:name="_xmsgs/ngdbuild.xmsgs"/>
+      <outfile xil_pn:name="scope_gen_top.bld"/>
+      <outfile xil_pn:name="scope_gen_top.ngd"/>
+      <outfile xil_pn:name="scope_gen_top_ngdbuild.xrpt"/>
+    </transform>
+    <transform xil_pn:end_ts="1795744303" xil_pn:in_ck="-7854556666117280931" xil_pn:name="TRANEXT_map_spartan3" xil_pn:prop_ck="-5849673150125579957" xil_pn:start_ts="1795744299">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="WarningsGenerated"/>
+      <status xil_pn:value="ReadyToRun"/>
+      <status xil_pn:value="OutOfDateForOutputs"/>
+      <status xil_pn:value="OutputChanged"/>
+      <outfile xil_pn:name="_xmsgs/map.xmsgs"/>
+      <outfile xil_pn:name="scope_gen_top.pcf"/>
+      <outfile xil_pn:name="scope_gen_top_map.map"/>
+      <outfile xil_pn:name="scope_gen_top_map.mrp"/>
+      <outfile xil_pn:name="scope_gen_top_map.ncd"/>
+      <outfile xil_pn:name="scope_gen_top_map.ngm"/>
+      <outfile xil_pn:name="scope_gen_top_map.xrpt"/>
+      <outfile xil_pn:name="scope_gen_top_summary.xml"/>
+      <outfile xil_pn:name="scope_gen_top_usage.xml"/>
+    </transform>
+    <transform xil_pn:end_ts="1795744316" xil_pn:in_ck="8153592649654829974" xil_pn:name="TRANEXT_par_spartan3" xil_pn:prop_ck="-5563652517805085498" xil_pn:start_ts="1795744303">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+      <outfile xil_pn:name="_xmsgs/par.xmsgs"/>
+      <outfile xil_pn:name="scope_gen_top.ncd"/>
+      <outfile xil_pn:name="scope_gen_top.pad"/>
+      <outfile xil_pn:name="scope_gen_top.par"/>
+      <outfile xil_pn:name="scope_gen_top.ptwx"/>
+      <outfile xil_pn:name="scope_gen_top.unroutes"/>
+      <outfile xil_pn:name="scope_gen_top.xpi"/>
+      <outfile xil_pn:name="scope_gen_top_pad.csv"/>
+      <outfile xil_pn:name="scope_gen_top_pad.txt"/>
+      <outfile xil_pn:name="scope_gen_top_par.xrpt"/>
+    </transform>
+    <transform xil_pn:end_ts="1795744324" xil_pn:in_ck="-8055652893350226488" xil_pn:name="TRANEXT_bitFile_spartan3e" xil_pn:prop_ck="-7817169320884990698" xil_pn:start_ts="1795744320">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="WarningsGenerated"/>
+      <status xil_pn:value="ReadyToRun"/>
+      <outfile xil_pn:name="_xmsgs/bitgen.xmsgs"/>
+      <outfile xil_pn:name="scope_gen_top.bgn"/>
+      <outfile xil_pn:name="scope_gen_top.bit"/>
+      <outfile xil_pn:name="scope_gen_top.drc"/>
+      <outfile xil_pn:name="scope_gen_top.ut"/>
+      <outfile xil_pn:name="webtalk.log"/>
+      <outfile xil_pn:name="webtalk_pn.xml"/>
+    </transform>
+    <transform xil_pn:end_ts="1795657917" xil_pn:in_ck="-8055652893350239342" xil_pn:name="TRAN_configureTargetDevice" xil_pn:prop_ck="5582947192412673156" xil_pn:start_ts="1795657916">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+      <status xil_pn:value="OutOfDateForInputs"/>
+      <status xil_pn:value="InputChanged"/>
+    </transform>
+    <transform xil_pn:end_ts="1795744316" xil_pn:in_ck="-2130916477166054823" xil_pn:name="TRAN_postRouteTrce" xil_pn:prop_ck="445577401284416186" xil_pn:start_ts="1795744313">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+      <outfile xil_pn:name="_xmsgs/trce.xmsgs"/>
+      <outfile xil_pn:name="scope_gen_top.twr"/>
+      <outfile xil_pn:name="scope_gen_top.twx"/>
+    </transform>
+  </transforms>
+
+</generated_project>

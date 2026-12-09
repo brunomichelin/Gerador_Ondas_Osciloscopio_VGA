@@ -1,0 +1,12 @@
+MO btn_pulse NULL btn_pulse.v vlg50/btn__pulse.bin 1795744289
+MO wave_gen NULL wave_gen.v vlg30/wave__gen.bin 1795744289
+MO scope_gen_top NULL scope_gen_top.v vlg61/scope__gen__top.bin 1795744289
+MO spi_sched NULL spi_sched.v vlg3E/spi__sched.bin 1795744289
+MO scope_ram NULL scope_ram.v vlg7D/scope__ram.bin 1795744289
+MO bin2bcd13 NULL bin2bcd13.v vlg54/bin2bcd13.bin 1795744289
+MO sine_rom NULL sine_rom.v vlg60/sine__rom.bin 1795744289
+MO font_rom NULL font_rom.v vlg6C/font__rom.bin 1795744289
+MO rot_dec NULL rot_dec.v vlg34/rot__dec.bin 1795744289
+MO vga_scope NULL vga_scope.v vlg6B/vga__scope.bin 1795744289
+MO arb_rom NULL arb_rom.v vlg62/arb__rom.bin 1795744289
+MO scope_capture NULL scope_capture.v vlg29/scope__capture.bin 1795744289

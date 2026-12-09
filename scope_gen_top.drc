@@ -1,0 +1,12 @@
+Release 14.7 Drc P.20131013 (lin64)
+Copyright (c) 1995-2013 Xilinx, Inc.  All rights reserved.
+
+Fri Nov 27 01:52:02 2026
+
+drc -z scope_gen_top.ncd scope_gen_top.pcf
+
+WARNING:PhysDesignRules:1063 - Issue with pin connections and/or configuration
+   on block:<u_ram/Mram_mem.A>:<RAMB16_RAMB16A>.  The block is configured to use
+   an input parity pins. There is a dangling output parity pin.
+DRC detected 0 errors and 1 warnings.  Please see the previously displayed
+individual error or warning messages for more details.

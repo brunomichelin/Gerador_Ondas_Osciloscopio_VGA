@@ -1,0 +1,730 @@
+--------------------------------------------------------------------------------
+Release 14.7 Trace  (lin64)
+Copyright (c) 1995-2013 Xilinx, Inc.  All rights reserved.
+
+/opt/Xilinx/14.7/ISE_DS/ISE/bin/lin64/unwrapped/trce -intstyle ise -v 3 -s 4 -n
+3 -fastpaths -xml scope_gen_top.twx scope_gen_top.ncd -o scope_gen_top.twr
+scope_gen_top.pcf -ucf scope_gen_top.ucf
+
+Design file:              scope_gen_top.ncd
+Physical constraint file: scope_gen_top.pcf
+Device,package,speed:     xc3s500e,fg320,-4 (PRODUCTION 1.27 2013-10-13)
+Report level:             verbose report
+
+Environment Variable      Effect 
+--------------------      ------ 
+NONE                      No environment variables were set
+--------------------------------------------------------------------------------
+
+INFO:Timing:3412 - To improve timing, see the Timing Closure User Guide (UG612).
+INFO:Timing:2752 - To get complete path coverage, use the unconstrained paths 
+   option. All paths that are not constrained will be reported in the 
+   unconstrained paths section(s) of the report.
+INFO:Timing:3339 - The clock-to-out numbers in this timing report are based on 
+   a 50 Ohm transmission line loading model.  For the details of this model, 
+   and for more information on accounting for different loading conditions, 
+   please see the device datasheet.
+INFO:Timing:3390 - This architecture does not support a default System Jitter 
+   value, please add SYSTEM_JITTER constraint to the UCF to modify the Clock 
+   Uncertainty calculation.
+INFO:Timing:3389 - This architecture does not support 'Discrete Jitter' and 
+   'Phase Error' calculations, these terms will be zero in the Clock 
+   Uncertainty calculation.  Please make appropriate modification to 
+   SYSTEM_JITTER to account for the unsupported Discrete Jitter and Phase 
+   Error.
+
+================================================================================
+Timing constraint: NET "clk_BUFGP/IBUFG" PERIOD = 20 ns HIGH 40%;
+For more information, see Period Analysis in the Timing Closure User Guide (UG612).
+
+ 280565 paths analyzed, 1823 endpoints analyzed, 0 failing endpoints
+ 0 timing errors detected. (0 setup errors, 0 hold errors, 0 component switching limit errors)
+ Minimum period is  19.536ns.
+--------------------------------------------------------------------------------
+
+Paths for end point u_vga/vga_blue (SLICE_X50Y68.F1), 20285 paths
+--------------------------------------------------------------------------------
+Slack (setup path):     0.464ns (requirement - (data path - clock path skew + uncertainty))
+  Source:               u_vga/s1_y_8 (FF)
+  Destination:          u_vga/vga_blue (FF)
+  Requirement:          20.000ns
+  Data Path Delay:      19.536ns (Levels of Logic = 11)
+  Clock Path Skew:      0.000ns
+  Source Clock:         clk_BUFGP rising at 0.000ns
+  Destination Clock:    clk_BUFGP rising at 20.000ns
+  Clock Uncertainty:    0.000ns
+
+  Maximum Data Path: u_vga/s1_y_8 to u_vga/vga_blue
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    SLICE_X48Y69.YQ      Tcko                  0.652   u_vga/s1_y<9>
+                                                       u_vga/s1_y_8
+    SLICE_X46Y58.G3      net (fanout=8)        2.275   u_vga/s1_y<8>
+    SLICE_X46Y58.Y       Tilo                  0.759   u_vga/l0
+                                                       u_vga/l0_SW0
+    SLICE_X46Y58.F4      net (fanout=2)        0.030   N177
+    SLICE_X46Y58.X       Tilo                  0.759   u_vga/l0
+                                                       u_vga/l0
+    SLICE_X48Y38.F2      net (fanout=24)       2.084   u_vga/l0
+    SLICE_X48Y38.X       Tilo                  0.759   u_vga/cc<0>52
+                                                       u_vga/cc<0>52
+    SLICE_X48Y47.F4      net (fanout=1)        0.527   u_vga/cc<0>52
+    SLICE_X48Y47.X       Tilo                  0.759   u_vga/cc<0>113
+                                                       u_vga/cc<0>113
+    SLICE_X45Y54.G4      net (fanout=3)        0.865   u_vga/cc<0>113
+    SLICE_X45Y54.Y       Tilo                  0.704   N344
+                                                       u_vga/cc<0>342
+    SLICE_X44Y63.F3      net (fanout=56)       0.916   u_vga/cc<0>
+    SLICE_X44Y63.X       Tilo                  0.759   u_vga/u_font/Mrom_bits57
+                                                       u_vga/u_font/Mrom_bits571
+    SLICE_X42Y57.F1      net (fanout=1)        0.666   u_vga/u_font/Mrom_bits57
+    SLICE_X42Y57.X       Tif5x                 1.152   u_vga/Mmux__COND_2_17_f5
+                                                       u_vga/Mmux__COND_2_17_f5_G
+                                                       u_vga/Mmux__COND_2_17_f5
+    SLICE_X44Y56.F2      net (fanout=1)        0.398   u_vga/Mmux__COND_2_17_f5
+    SLICE_X44Y56.X       Tilo                  0.759   u_vga/cc<3>5
+                                                       u_vga/cc<3>472
+    SLICE_X45Y61.F4      net (fanout=1)        0.275   u_vga/cc<3>5
+    SLICE_X45Y61.X       Tif5x                 1.025   u_vga/Mmux__COND_2_8_f5
+                                                       u_vga/Mmux__COND_2_8_f5_G
+                                                       u_vga/Mmux__COND_2_8_f5
+    SLICE_X47Y62.G1      net (fanout=1)        0.519   u_vga/Mmux__COND_2_8_f5
+    SLICE_X47Y62.X       Tif5x                 1.025   u_vga/_COND_21
+                                                       u_vga/Mmux__COND_2_2_f5_F
+                                                       u_vga/Mmux__COND_2_2_f5
+    SLICE_X50Y68.F1      net (fanout=3)        0.977   u_vga/_COND_21
+    SLICE_X50Y68.CLK     Tfck                  0.892   u_vga/vga_blue
+                                                       u_vga/b156
+                                                       u_vga/vga_blue
+    -------------------------------------------------  ---------------------------
+    Total                                     19.536ns (10.004ns logic, 9.532ns route)
+                                                       (51.2% logic, 48.8% route)
+
+--------------------------------------------------------------------------------
+Slack (setup path):     0.697ns (requirement - (data path - clock path skew + uncertainty))
+  Source:               u_vga/s1_y_8 (FF)
+  Destination:          u_vga/vga_blue (FF)
+  Requirement:          20.000ns
+  Data Path Delay:      19.303ns (Levels of Logic = 11)
+  Clock Path Skew:      0.000ns
+  Source Clock:         clk_BUFGP rising at 0.000ns
+  Destination Clock:    clk_BUFGP rising at 20.000ns
+  Clock Uncertainty:    0.000ns
+
+  Maximum Data Path: u_vga/s1_y_8 to u_vga/vga_blue
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    SLICE_X48Y69.YQ      Tcko                  0.652   u_vga/s1_y<9>
+                                                       u_vga/s1_y_8
+    SLICE_X46Y58.G3      net (fanout=8)        2.275   u_vga/s1_y<8>
+    SLICE_X46Y58.Y       Tilo                  0.759   u_vga/l0
+                                                       u_vga/l0_SW0
+    SLICE_X46Y58.F4      net (fanout=2)        0.030   N177
+    SLICE_X46Y58.X       Tilo                  0.759   u_vga/l0
+                                                       u_vga/l0
+    SLICE_X48Y38.F2      net (fanout=24)       2.084   u_vga/l0
+    SLICE_X48Y38.X       Tilo                  0.759   u_vga/cc<0>52
+                                                       u_vga/cc<0>52
+    SLICE_X48Y47.F4      net (fanout=1)        0.527   u_vga/cc<0>52
+    SLICE_X48Y47.X       Tilo                  0.759   u_vga/cc<0>113
+                                                       u_vga/cc<0>113
+    SLICE_X45Y54.G4      net (fanout=3)        0.865   u_vga/cc<0>113
+    SLICE_X45Y54.Y       Tilo                  0.704   N344
+                                                       u_vga/cc<0>342
+    SLICE_X42Y54.F1      net (fanout=56)       0.998   u_vga/cc<0>
+    SLICE_X42Y54.X       Tilo                  0.759   u_vga/u_font/Mrom_bits25
+                                                       u_vga/u_font/Mrom_bits251
+    SLICE_X42Y57.G3      net (fanout=3)        0.351   u_vga/u_font/Mrom_bits25
+    SLICE_X42Y57.X       Tif5x                 1.152   u_vga/Mmux__COND_2_17_f5
+                                                       u_vga/Mmux__COND_2_17_f5_F
+                                                       u_vga/Mmux__COND_2_17_f5
+    SLICE_X44Y56.F2      net (fanout=1)        0.398   u_vga/Mmux__COND_2_17_f5
+    SLICE_X44Y56.X       Tilo                  0.759   u_vga/cc<3>5
+                                                       u_vga/cc<3>472
+    SLICE_X45Y61.F4      net (fanout=1)        0.275   u_vga/cc<3>5
+    SLICE_X45Y61.X       Tif5x                 1.025   u_vga/Mmux__COND_2_8_f5
+                                                       u_vga/Mmux__COND_2_8_f5_G
+                                                       u_vga/Mmux__COND_2_8_f5
+    SLICE_X47Y62.G1      net (fanout=1)        0.519   u_vga/Mmux__COND_2_8_f5
+    SLICE_X47Y62.X       Tif5x                 1.025   u_vga/_COND_21
+                                                       u_vga/Mmux__COND_2_2_f5_F
+                                                       u_vga/Mmux__COND_2_2_f5
+    SLICE_X50Y68.F1      net (fanout=3)        0.977   u_vga/_COND_21
+    SLICE_X50Y68.CLK     Tfck                  0.892   u_vga/vga_blue
+                                                       u_vga/b156
+                                                       u_vga/vga_blue
+    -------------------------------------------------  ---------------------------
+    Total                                     19.303ns (10.004ns logic, 9.299ns route)
+                                                       (51.8% logic, 48.2% route)
+
+--------------------------------------------------------------------------------
+Slack (setup path):     0.823ns (requirement - (data path - clock path skew + uncertainty))
+  Source:               u_vga/s1_y_8 (FF)
+  Destination:          u_vga/vga_blue (FF)
+  Requirement:          20.000ns
+  Data Path Delay:      19.177ns (Levels of Logic = 11)
+  Clock Path Skew:      0.000ns
+  Source Clock:         clk_BUFGP rising at 0.000ns
+  Destination Clock:    clk_BUFGP rising at 20.000ns
+  Clock Uncertainty:    0.000ns
+
+  Maximum Data Path: u_vga/s1_y_8 to u_vga/vga_blue
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    SLICE_X48Y69.YQ      Tcko                  0.652   u_vga/s1_y<9>
+                                                       u_vga/s1_y_8
+    SLICE_X46Y58.G3      net (fanout=8)        2.275   u_vga/s1_y<8>
+    SLICE_X46Y58.Y       Tilo                  0.759   u_vga/l0
+                                                       u_vga/l0_SW0
+    SLICE_X46Y58.F4      net (fanout=2)        0.030   N177
+    SLICE_X46Y58.X       Tilo                  0.759   u_vga/l0
+                                                       u_vga/l0
+    SLICE_X48Y38.F2      net (fanout=24)       2.084   u_vga/l0
+    SLICE_X48Y38.X       Tilo                  0.759   u_vga/cc<0>52
+                                                       u_vga/cc<0>52
+    SLICE_X48Y47.F4      net (fanout=1)        0.527   u_vga/cc<0>52
+    SLICE_X48Y47.X       Tilo                  0.759   u_vga/cc<0>113
+                                                       u_vga/cc<0>113
+    SLICE_X45Y54.G4      net (fanout=3)        0.865   u_vga/cc<0>113
+    SLICE_X45Y54.Y       Tilo                  0.704   N344
+                                                       u_vga/cc<0>342
+    SLICE_X44Y59.F3      net (fanout=56)       0.563   u_vga/cc<0>
+    SLICE_X44Y59.X       Tilo                  0.759   u_vga/u_font/Mrom_bits26
+                                                       u_vga/u_font/Mrom_bits261
+    SLICE_X42Y57.F3      net (fanout=2)        0.660   u_vga/u_font/Mrom_bits26
+    SLICE_X42Y57.X       Tif5x                 1.152   u_vga/Mmux__COND_2_17_f5
+                                                       u_vga/Mmux__COND_2_17_f5_G
+                                                       u_vga/Mmux__COND_2_17_f5
+    SLICE_X44Y56.F2      net (fanout=1)        0.398   u_vga/Mmux__COND_2_17_f5
+    SLICE_X44Y56.X       Tilo                  0.759   u_vga/cc<3>5
+                                                       u_vga/cc<3>472
+    SLICE_X45Y61.F4      net (fanout=1)        0.275   u_vga/cc<3>5
+    SLICE_X45Y61.X       Tif5x                 1.025   u_vga/Mmux__COND_2_8_f5
+                                                       u_vga/Mmux__COND_2_8_f5_G
+                                                       u_vga/Mmux__COND_2_8_f5
+    SLICE_X47Y62.G1      net (fanout=1)        0.519   u_vga/Mmux__COND_2_8_f5
+    SLICE_X47Y62.X       Tif5x                 1.025   u_vga/_COND_21
+                                                       u_vga/Mmux__COND_2_2_f5_F
+                                                       u_vga/Mmux__COND_2_2_f5
+    SLICE_X50Y68.F1      net (fanout=3)        0.977   u_vga/_COND_21
+    SLICE_X50Y68.CLK     Tfck                  0.892   u_vga/vga_blue
+                                                       u_vga/b156
+                                                       u_vga/vga_blue
+    -------------------------------------------------  ---------------------------
+    Total                                     19.177ns (10.004ns logic, 9.173ns route)
+                                                       (52.2% logic, 47.8% route)
+
+--------------------------------------------------------------------------------
+
+Paths for end point u_vga/vga_green (SLICE_X50Y66.F3), 20285 paths
+--------------------------------------------------------------------------------
+Slack (setup path):     0.539ns (requirement - (data path - clock path skew + uncertainty))
+  Source:               u_vga/s1_y_8 (FF)
+  Destination:          u_vga/vga_green (FF)
+  Requirement:          20.000ns
+  Data Path Delay:      19.461ns (Levels of Logic = 11)
+  Clock Path Skew:      0.000ns
+  Source Clock:         clk_BUFGP rising at 0.000ns
+  Destination Clock:    clk_BUFGP rising at 20.000ns
+  Clock Uncertainty:    0.000ns
+
+  Maximum Data Path: u_vga/s1_y_8 to u_vga/vga_green
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    SLICE_X48Y69.YQ      Tcko                  0.652   u_vga/s1_y<9>
+                                                       u_vga/s1_y_8
+    SLICE_X46Y58.G3      net (fanout=8)        2.275   u_vga/s1_y<8>
+    SLICE_X46Y58.Y       Tilo                  0.759   u_vga/l0
+                                                       u_vga/l0_SW0
+    SLICE_X46Y58.F4      net (fanout=2)        0.030   N177
+    SLICE_X46Y58.X       Tilo                  0.759   u_vga/l0
+                                                       u_vga/l0
+    SLICE_X48Y38.F2      net (fanout=24)       2.084   u_vga/l0
+    SLICE_X48Y38.X       Tilo                  0.759   u_vga/cc<0>52
+                                                       u_vga/cc<0>52
+    SLICE_X48Y47.F4      net (fanout=1)        0.527   u_vga/cc<0>52
+    SLICE_X48Y47.X       Tilo                  0.759   u_vga/cc<0>113
+                                                       u_vga/cc<0>113
+    SLICE_X45Y54.G4      net (fanout=3)        0.865   u_vga/cc<0>113
+    SLICE_X45Y54.Y       Tilo                  0.704   N344
+                                                       u_vga/cc<0>342
+    SLICE_X44Y63.F3      net (fanout=56)       0.916   u_vga/cc<0>
+    SLICE_X44Y63.X       Tilo                  0.759   u_vga/u_font/Mrom_bits57
+                                                       u_vga/u_font/Mrom_bits571
+    SLICE_X42Y57.F1      net (fanout=1)        0.666   u_vga/u_font/Mrom_bits57
+    SLICE_X42Y57.X       Tif5x                 1.152   u_vga/Mmux__COND_2_17_f5
+                                                       u_vga/Mmux__COND_2_17_f5_G
+                                                       u_vga/Mmux__COND_2_17_f5
+    SLICE_X44Y56.F2      net (fanout=1)        0.398   u_vga/Mmux__COND_2_17_f5
+    SLICE_X44Y56.X       Tilo                  0.759   u_vga/cc<3>5
+                                                       u_vga/cc<3>472
+    SLICE_X45Y61.F4      net (fanout=1)        0.275   u_vga/cc<3>5
+    SLICE_X45Y61.X       Tif5x                 1.025   u_vga/Mmux__COND_2_8_f5
+                                                       u_vga/Mmux__COND_2_8_f5_G
+                                                       u_vga/Mmux__COND_2_8_f5
+    SLICE_X47Y62.G1      net (fanout=1)        0.519   u_vga/Mmux__COND_2_8_f5
+    SLICE_X47Y62.X       Tif5x                 1.025   u_vga/_COND_21
+                                                       u_vga/Mmux__COND_2_2_f5_F
+                                                       u_vga/Mmux__COND_2_2_f5
+    SLICE_X50Y66.F3      net (fanout=3)        0.902   u_vga/_COND_21
+    SLICE_X50Y66.CLK     Tfck                  0.892   u_vga/vga_green
+                                                       u_vga/g
+                                                       u_vga/vga_green
+    -------------------------------------------------  ---------------------------
+    Total                                     19.461ns (10.004ns logic, 9.457ns route)
+                                                       (51.4% logic, 48.6% route)
+
+--------------------------------------------------------------------------------
+Slack (setup path):     0.772ns (requirement - (data path - clock path skew + uncertainty))
+  Source:               u_vga/s1_y_8 (FF)
+  Destination:          u_vga/vga_green (FF)
+  Requirement:          20.000ns
+  Data Path Delay:      19.228ns (Levels of Logic = 11)
+  Clock Path Skew:      0.000ns
+  Source Clock:         clk_BUFGP rising at 0.000ns
+  Destination Clock:    clk_BUFGP rising at 20.000ns
+  Clock Uncertainty:    0.000ns
+
+  Maximum Data Path: u_vga/s1_y_8 to u_vga/vga_green
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    SLICE_X48Y69.YQ      Tcko                  0.652   u_vga/s1_y<9>
+                                                       u_vga/s1_y_8
+    SLICE_X46Y58.G3      net (fanout=8)        2.275   u_vga/s1_y<8>
+    SLICE_X46Y58.Y       Tilo                  0.759   u_vga/l0
+                                                       u_vga/l0_SW0
+    SLICE_X46Y58.F4      net (fanout=2)        0.030   N177
+    SLICE_X46Y58.X       Tilo                  0.759   u_vga/l0
+                                                       u_vga/l0
+    SLICE_X48Y38.F2      net (fanout=24)       2.084   u_vga/l0
+    SLICE_X48Y38.X       Tilo                  0.759   u_vga/cc<0>52
+                                                       u_vga/cc<0>52
+    SLICE_X48Y47.F4      net (fanout=1)        0.527   u_vga/cc<0>52
+    SLICE_X48Y47.X       Tilo                  0.759   u_vga/cc<0>113
+                                                       u_vga/cc<0>113
+    SLICE_X45Y54.G4      net (fanout=3)        0.865   u_vga/cc<0>113
+    SLICE_X45Y54.Y       Tilo                  0.704   N344
+                                                       u_vga/cc<0>342
+    SLICE_X42Y54.F1      net (fanout=56)       0.998   u_vga/cc<0>
+    SLICE_X42Y54.X       Tilo                  0.759   u_vga/u_font/Mrom_bits25
+                                                       u_vga/u_font/Mrom_bits251
+    SLICE_X42Y57.G3      net (fanout=3)        0.351   u_vga/u_font/Mrom_bits25
+    SLICE_X42Y57.X       Tif5x                 1.152   u_vga/Mmux__COND_2_17_f5
+                                                       u_vga/Mmux__COND_2_17_f5_F
+                                                       u_vga/Mmux__COND_2_17_f5
+    SLICE_X44Y56.F2      net (fanout=1)        0.398   u_vga/Mmux__COND_2_17_f5
+    SLICE_X44Y56.X       Tilo                  0.759   u_vga/cc<3>5
+                                                       u_vga/cc<3>472
+    SLICE_X45Y61.F4      net (fanout=1)        0.275   u_vga/cc<3>5
+    SLICE_X45Y61.X       Tif5x                 1.025   u_vga/Mmux__COND_2_8_f5
+                                                       u_vga/Mmux__COND_2_8_f5_G
+                                                       u_vga/Mmux__COND_2_8_f5
+    SLICE_X47Y62.G1      net (fanout=1)        0.519   u_vga/Mmux__COND_2_8_f5
+    SLICE_X47Y62.X       Tif5x                 1.025   u_vga/_COND_21
+                                                       u_vga/Mmux__COND_2_2_f5_F
+                                                       u_vga/Mmux__COND_2_2_f5
+    SLICE_X50Y66.F3      net (fanout=3)        0.902   u_vga/_COND_21
+    SLICE_X50Y66.CLK     Tfck                  0.892   u_vga/vga_green
+                                                       u_vga/g
+                                                       u_vga/vga_green
+    -------------------------------------------------  ---------------------------
+    Total                                     19.228ns (10.004ns logic, 9.224ns route)
+                                                       (52.0% logic, 48.0% route)
+
+--------------------------------------------------------------------------------
+Slack (setup path):     0.898ns (requirement - (data path - clock path skew + uncertainty))
+  Source:               u_vga/s1_y_8 (FF)
+  Destination:          u_vga/vga_green (FF)
+  Requirement:          20.000ns
+  Data Path Delay:      19.102ns (Levels of Logic = 11)
+  Clock Path Skew:      0.000ns
+  Source Clock:         clk_BUFGP rising at 0.000ns
+  Destination Clock:    clk_BUFGP rising at 20.000ns
+  Clock Uncertainty:    0.000ns
+
+  Maximum Data Path: u_vga/s1_y_8 to u_vga/vga_green
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    SLICE_X48Y69.YQ      Tcko                  0.652   u_vga/s1_y<9>
+                                                       u_vga/s1_y_8
+    SLICE_X46Y58.G3      net (fanout=8)        2.275   u_vga/s1_y<8>
+    SLICE_X46Y58.Y       Tilo                  0.759   u_vga/l0
+                                                       u_vga/l0_SW0
+    SLICE_X46Y58.F4      net (fanout=2)        0.030   N177
+    SLICE_X46Y58.X       Tilo                  0.759   u_vga/l0
+                                                       u_vga/l0
+    SLICE_X48Y38.F2      net (fanout=24)       2.084   u_vga/l0
+    SLICE_X48Y38.X       Tilo                  0.759   u_vga/cc<0>52
+                                                       u_vga/cc<0>52
+    SLICE_X48Y47.F4      net (fanout=1)        0.527   u_vga/cc<0>52
+    SLICE_X48Y47.X       Tilo                  0.759   u_vga/cc<0>113
+                                                       u_vga/cc<0>113
+    SLICE_X45Y54.G4      net (fanout=3)        0.865   u_vga/cc<0>113
+    SLICE_X45Y54.Y       Tilo                  0.704   N344
+                                                       u_vga/cc<0>342
+    SLICE_X44Y59.F3      net (fanout=56)       0.563   u_vga/cc<0>
+    SLICE_X44Y59.X       Tilo                  0.759   u_vga/u_font/Mrom_bits26
+                                                       u_vga/u_font/Mrom_bits261
+    SLICE_X42Y57.F3      net (fanout=2)        0.660   u_vga/u_font/Mrom_bits26
+    SLICE_X42Y57.X       Tif5x                 1.152   u_vga/Mmux__COND_2_17_f5
+                                                       u_vga/Mmux__COND_2_17_f5_G
+                                                       u_vga/Mmux__COND_2_17_f5
+    SLICE_X44Y56.F2      net (fanout=1)        0.398   u_vga/Mmux__COND_2_17_f5
+    SLICE_X44Y56.X       Tilo                  0.759   u_vga/cc<3>5
+                                                       u_vga/cc<3>472
+    SLICE_X45Y61.F4      net (fanout=1)        0.275   u_vga/cc<3>5
+    SLICE_X45Y61.X       Tif5x                 1.025   u_vga/Mmux__COND_2_8_f5
+                                                       u_vga/Mmux__COND_2_8_f5_G
+                                                       u_vga/Mmux__COND_2_8_f5
+    SLICE_X47Y62.G1      net (fanout=1)        0.519   u_vga/Mmux__COND_2_8_f5
+    SLICE_X47Y62.X       Tif5x                 1.025   u_vga/_COND_21
+                                                       u_vga/Mmux__COND_2_2_f5_F
+                                                       u_vga/Mmux__COND_2_2_f5
+    SLICE_X50Y66.F3      net (fanout=3)        0.902   u_vga/_COND_21
+    SLICE_X50Y66.CLK     Tfck                  0.892   u_vga/vga_green
+                                                       u_vga/g
+                                                       u_vga/vga_green
+    -------------------------------------------------  ---------------------------
+    Total                                     19.102ns (10.004ns logic, 9.098ns route)
+                                                       (52.4% logic, 47.6% route)
+
+--------------------------------------------------------------------------------
+
+Paths for end point u_vga/vga_red (SLICE_X50Y67.F3), 20285 paths
+--------------------------------------------------------------------------------
+Slack (setup path):     0.539ns (requirement - (data path - clock path skew + uncertainty))
+  Source:               u_vga/s1_y_8 (FF)
+  Destination:          u_vga/vga_red (FF)
+  Requirement:          20.000ns
+  Data Path Delay:      19.461ns (Levels of Logic = 11)
+  Clock Path Skew:      0.000ns
+  Source Clock:         clk_BUFGP rising at 0.000ns
+  Destination Clock:    clk_BUFGP rising at 20.000ns
+  Clock Uncertainty:    0.000ns
+
+  Maximum Data Path: u_vga/s1_y_8 to u_vga/vga_red
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    SLICE_X48Y69.YQ      Tcko                  0.652   u_vga/s1_y<9>
+                                                       u_vga/s1_y_8
+    SLICE_X46Y58.G3      net (fanout=8)        2.275   u_vga/s1_y<8>
+    SLICE_X46Y58.Y       Tilo                  0.759   u_vga/l0
+                                                       u_vga/l0_SW0
+    SLICE_X46Y58.F4      net (fanout=2)        0.030   N177
+    SLICE_X46Y58.X       Tilo                  0.759   u_vga/l0
+                                                       u_vga/l0
+    SLICE_X48Y38.F2      net (fanout=24)       2.084   u_vga/l0
+    SLICE_X48Y38.X       Tilo                  0.759   u_vga/cc<0>52
+                                                       u_vga/cc<0>52
+    SLICE_X48Y47.F4      net (fanout=1)        0.527   u_vga/cc<0>52
+    SLICE_X48Y47.X       Tilo                  0.759   u_vga/cc<0>113
+                                                       u_vga/cc<0>113
+    SLICE_X45Y54.G4      net (fanout=3)        0.865   u_vga/cc<0>113
+    SLICE_X45Y54.Y       Tilo                  0.704   N344
+                                                       u_vga/cc<0>342
+    SLICE_X44Y63.F3      net (fanout=56)       0.916   u_vga/cc<0>
+    SLICE_X44Y63.X       Tilo                  0.759   u_vga/u_font/Mrom_bits57
+                                                       u_vga/u_font/Mrom_bits571
+    SLICE_X42Y57.F1      net (fanout=1)        0.666   u_vga/u_font/Mrom_bits57
+    SLICE_X42Y57.X       Tif5x                 1.152   u_vga/Mmux__COND_2_17_f5
+                                                       u_vga/Mmux__COND_2_17_f5_G
+                                                       u_vga/Mmux__COND_2_17_f5
+    SLICE_X44Y56.F2      net (fanout=1)        0.398   u_vga/Mmux__COND_2_17_f5
+    SLICE_X44Y56.X       Tilo                  0.759   u_vga/cc<3>5
+                                                       u_vga/cc<3>472
+    SLICE_X45Y61.F4      net (fanout=1)        0.275   u_vga/cc<3>5
+    SLICE_X45Y61.X       Tif5x                 1.025   u_vga/Mmux__COND_2_8_f5
+                                                       u_vga/Mmux__COND_2_8_f5_G
+                                                       u_vga/Mmux__COND_2_8_f5
+    SLICE_X47Y62.G1      net (fanout=1)        0.519   u_vga/Mmux__COND_2_8_f5
+    SLICE_X47Y62.X       Tif5x                 1.025   u_vga/_COND_21
+                                                       u_vga/Mmux__COND_2_2_f5_F
+                                                       u_vga/Mmux__COND_2_2_f5
+    SLICE_X50Y67.F3      net (fanout=3)        0.902   u_vga/_COND_21
+    SLICE_X50Y67.CLK     Tfck                  0.892   u_vga/vga_red
+                                                       u_vga/r
+                                                       u_vga/vga_red
+    -------------------------------------------------  ---------------------------
+    Total                                     19.461ns (10.004ns logic, 9.457ns route)
+                                                       (51.4% logic, 48.6% route)
+
+--------------------------------------------------------------------------------
+Slack (setup path):     0.772ns (requirement - (data path - clock path skew + uncertainty))
+  Source:               u_vga/s1_y_8 (FF)
+  Destination:          u_vga/vga_red (FF)
+  Requirement:          20.000ns
+  Data Path Delay:      19.228ns (Levels of Logic = 11)
+  Clock Path Skew:      0.000ns
+  Source Clock:         clk_BUFGP rising at 0.000ns
+  Destination Clock:    clk_BUFGP rising at 20.000ns
+  Clock Uncertainty:    0.000ns
+
+  Maximum Data Path: u_vga/s1_y_8 to u_vga/vga_red
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    SLICE_X48Y69.YQ      Tcko                  0.652   u_vga/s1_y<9>
+                                                       u_vga/s1_y_8
+    SLICE_X46Y58.G3      net (fanout=8)        2.275   u_vga/s1_y<8>
+    SLICE_X46Y58.Y       Tilo                  0.759   u_vga/l0
+                                                       u_vga/l0_SW0
+    SLICE_X46Y58.F4      net (fanout=2)        0.030   N177
+    SLICE_X46Y58.X       Tilo                  0.759   u_vga/l0
+                                                       u_vga/l0
+    SLICE_X48Y38.F2      net (fanout=24)       2.084   u_vga/l0
+    SLICE_X48Y38.X       Tilo                  0.759   u_vga/cc<0>52
+                                                       u_vga/cc<0>52
+    SLICE_X48Y47.F4      net (fanout=1)        0.527   u_vga/cc<0>52
+    SLICE_X48Y47.X       Tilo                  0.759   u_vga/cc<0>113
+                                                       u_vga/cc<0>113
+    SLICE_X45Y54.G4      net (fanout=3)        0.865   u_vga/cc<0>113
+    SLICE_X45Y54.Y       Tilo                  0.704   N344
+                                                       u_vga/cc<0>342
+    SLICE_X42Y54.F1      net (fanout=56)       0.998   u_vga/cc<0>
+    SLICE_X42Y54.X       Tilo                  0.759   u_vga/u_font/Mrom_bits25
+                                                       u_vga/u_font/Mrom_bits251
+    SLICE_X42Y57.G3      net (fanout=3)        0.351   u_vga/u_font/Mrom_bits25
+    SLICE_X42Y57.X       Tif5x                 1.152   u_vga/Mmux__COND_2_17_f5
+                                                       u_vga/Mmux__COND_2_17_f5_F
+                                                       u_vga/Mmux__COND_2_17_f5
+    SLICE_X44Y56.F2      net (fanout=1)        0.398   u_vga/Mmux__COND_2_17_f5
+    SLICE_X44Y56.X       Tilo                  0.759   u_vga/cc<3>5
+                                                       u_vga/cc<3>472
+    SLICE_X45Y61.F4      net (fanout=1)        0.275   u_vga/cc<3>5
+    SLICE_X45Y61.X       Tif5x                 1.025   u_vga/Mmux__COND_2_8_f5
+                                                       u_vga/Mmux__COND_2_8_f5_G
+                                                       u_vga/Mmux__COND_2_8_f5
+    SLICE_X47Y62.G1      net (fanout=1)        0.519   u_vga/Mmux__COND_2_8_f5
+    SLICE_X47Y62.X       Tif5x                 1.025   u_vga/_COND_21
+                                                       u_vga/Mmux__COND_2_2_f5_F
+                                                       u_vga/Mmux__COND_2_2_f5
+    SLICE_X50Y67.F3      net (fanout=3)        0.902   u_vga/_COND_21
+    SLICE_X50Y67.CLK     Tfck                  0.892   u_vga/vga_red
+                                                       u_vga/r
+                                                       u_vga/vga_red
+    -------------------------------------------------  ---------------------------
+    Total                                     19.228ns (10.004ns logic, 9.224ns route)
+                                                       (52.0% logic, 48.0% route)
+
+--------------------------------------------------------------------------------
+Slack (setup path):     0.898ns (requirement - (data path - clock path skew + uncertainty))
+  Source:               u_vga/s1_y_8 (FF)
+  Destination:          u_vga/vga_red (FF)
+  Requirement:          20.000ns
+  Data Path Delay:      19.102ns (Levels of Logic = 11)
+  Clock Path Skew:      0.000ns
+  Source Clock:         clk_BUFGP rising at 0.000ns
+  Destination Clock:    clk_BUFGP rising at 20.000ns
+  Clock Uncertainty:    0.000ns
+
+  Maximum Data Path: u_vga/s1_y_8 to u_vga/vga_red
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    SLICE_X48Y69.YQ      Tcko                  0.652   u_vga/s1_y<9>
+                                                       u_vga/s1_y_8
+    SLICE_X46Y58.G3      net (fanout=8)        2.275   u_vga/s1_y<8>
+    SLICE_X46Y58.Y       Tilo                  0.759   u_vga/l0
+                                                       u_vga/l0_SW0
+    SLICE_X46Y58.F4      net (fanout=2)        0.030   N177
+    SLICE_X46Y58.X       Tilo                  0.759   u_vga/l0
+                                                       u_vga/l0
+    SLICE_X48Y38.F2      net (fanout=24)       2.084   u_vga/l0
+    SLICE_X48Y38.X       Tilo                  0.759   u_vga/cc<0>52
+                                                       u_vga/cc<0>52
+    SLICE_X48Y47.F4      net (fanout=1)        0.527   u_vga/cc<0>52
+    SLICE_X48Y47.X       Tilo                  0.759   u_vga/cc<0>113
+                                                       u_vga/cc<0>113
+    SLICE_X45Y54.G4      net (fanout=3)        0.865   u_vga/cc<0>113
+    SLICE_X45Y54.Y       Tilo                  0.704   N344
+                                                       u_vga/cc<0>342
+    SLICE_X44Y59.F3      net (fanout=56)       0.563   u_vga/cc<0>
+    SLICE_X44Y59.X       Tilo                  0.759   u_vga/u_font/Mrom_bits26
+                                                       u_vga/u_font/Mrom_bits261
+    SLICE_X42Y57.F3      net (fanout=2)        0.660   u_vga/u_font/Mrom_bits26
+    SLICE_X42Y57.X       Tif5x                 1.152   u_vga/Mmux__COND_2_17_f5
+                                                       u_vga/Mmux__COND_2_17_f5_G
+                                                       u_vga/Mmux__COND_2_17_f5
+    SLICE_X44Y56.F2      net (fanout=1)        0.398   u_vga/Mmux__COND_2_17_f5
+    SLICE_X44Y56.X       Tilo                  0.759   u_vga/cc<3>5
+                                                       u_vga/cc<3>472
+    SLICE_X45Y61.F4      net (fanout=1)        0.275   u_vga/cc<3>5
+    SLICE_X45Y61.X       Tif5x                 1.025   u_vga/Mmux__COND_2_8_f5
+                                                       u_vga/Mmux__COND_2_8_f5_G
+                                                       u_vga/Mmux__COND_2_8_f5
+    SLICE_X47Y62.G1      net (fanout=1)        0.519   u_vga/Mmux__COND_2_8_f5
+    SLICE_X47Y62.X       Tif5x                 1.025   u_vga/_COND_21
+                                                       u_vga/Mmux__COND_2_2_f5_F
+                                                       u_vga/Mmux__COND_2_2_f5
+    SLICE_X50Y67.F3      net (fanout=3)        0.902   u_vga/_COND_21
+    SLICE_X50Y67.CLK     Tfck                  0.892   u_vga/vga_red
+                                                       u_vga/r
+                                                       u_vga/vga_red
+    -------------------------------------------------  ---------------------------
+    Total                                     19.102ns (10.004ns logic, 9.098ns route)
+                                                       (52.4% logic, 47.6% route)
+
+--------------------------------------------------------------------------------
+
+Hold Paths: NET "clk_BUFGP/IBUFG" PERIOD = 20 ns HIGH 40%;
+--------------------------------------------------------------------------------
+
+Paths for end point u_vga/s1_gy_3 (SLICE_X51Y82.BX), 1 path
+--------------------------------------------------------------------------------
+Slack (hold path):      0.962ns (requirement - (clock path skew + uncertainty - data path))
+  Source:               u_vga/gy_3 (FF)
+  Destination:          u_vga/s1_gy_3 (FF)
+  Requirement:          0.000ns
+  Data Path Delay:      0.966ns (Levels of Logic = 0)
+  Clock Path Skew:      0.004ns (0.009 - 0.005)
+  Source Clock:         clk_BUFGP rising at 20.000ns
+  Destination Clock:    clk_BUFGP rising at 20.000ns
+  Clock Uncertainty:    0.000ns
+
+  Minimum Data Path: u_vga/gy_3 to u_vga/s1_gy_3
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    SLICE_X50Y80.XQ      Tcko                  0.474   u_vga/gy<3>
+                                                       u_vga/gy_3
+    SLICE_X51Y82.BX      net (fanout=4)        0.399   u_vga/gy<3>
+    SLICE_X51Y82.CLK     Tckdi       (-Th)    -0.093   u_vga/s1_gy<3>
+                                                       u_vga/s1_gy_3
+    -------------------------------------------------  ---------------------------
+    Total                                      0.966ns (0.567ns logic, 0.399ns route)
+                                                       (58.7% logic, 41.3% route)
+
+--------------------------------------------------------------------------------
+
+Paths for end point u_spi/rx_21 (SLICE_X27Y42.BX), 1 path
+--------------------------------------------------------------------------------
+Slack (hold path):      0.970ns (requirement - (clock path skew + uncertainty - data path))
+  Source:               u_spi/rx_20 (FF)
+  Destination:          u_spi/rx_21 (FF)
+  Requirement:          0.000ns
+  Data Path Delay:      0.970ns (Levels of Logic = 0)
+  Clock Path Skew:      0.000ns
+  Source Clock:         clk_BUFGP rising at 20.000ns
+  Destination Clock:    clk_BUFGP rising at 20.000ns
+  Clock Uncertainty:    0.000ns
+
+  Minimum Data Path: u_spi/rx_20 to u_spi/rx_21
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    SLICE_X27Y42.YQ      Tcko                  0.470   u_spi/rx<21>
+                                                       u_spi/rx_20
+    SLICE_X27Y42.BX      net (fanout=2)        0.407   u_spi/rx<20>
+    SLICE_X27Y42.CLK     Tckdi       (-Th)    -0.093   u_spi/rx<21>
+                                                       u_spi/rx_21
+    -------------------------------------------------  ---------------------------
+    Total                                      0.970ns (0.563ns logic, 0.407ns route)
+                                                       (58.0% logic, 42.0% route)
+
+--------------------------------------------------------------------------------
+
+Paths for end point u_spi/adc_raw_13 (SLICE_X24Y48.BX), 1 path
+--------------------------------------------------------------------------------
+Slack (hold path):      0.972ns (requirement - (clock path skew + uncertainty - data path))
+  Source:               u_spi/rx_31 (FF)
+  Destination:          u_spi/adc_raw_13 (FF)
+  Requirement:          0.000ns
+  Data Path Delay:      0.972ns (Levels of Logic = 0)
+  Clock Path Skew:      0.000ns
+  Source Clock:         clk_BUFGP rising at 20.000ns
+  Destination Clock:    clk_BUFGP rising at 20.000ns
+  Clock Uncertainty:    0.000ns
+
+  Minimum Data Path: u_spi/rx_31 to u_spi/adc_raw_13
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    SLICE_X24Y49.XQ      Tcko                  0.474   u_spi/rx<31>
+                                                       u_spi/rx_31
+    SLICE_X24Y48.BX      net (fanout=1)        0.364   u_spi/rx<31>
+    SLICE_X24Y48.CLK     Tckdi       (-Th)    -0.134   u_spi/adc_raw<13>
+                                                       u_spi/adc_raw_13
+    -------------------------------------------------  ---------------------------
+    Total                                      0.972ns (0.608ns logic, 0.364ns route)
+                                                       (62.6% logic, 37.4% route)
+
+--------------------------------------------------------------------------------
+
+Component Switching Limit Checks: NET "clk_BUFGP/IBUFG" PERIOD = 20 ns HIGH 40%;
+--------------------------------------------------------------------------------
+Slack: 14.793ns (period - (min high pulse limit / (high pulse / period)))
+  Period: 20.000ns
+  High pulse: 8.000ns
+  High pulse limit: 2.083ns (Tmspwh_P)
+  Physical resource: u_wave/Mmult_prod_mult0000/CLK
+  Logical resource: u_wave/Mmult_prod_mult0000/CLK
+  Location pin: MULT18X18_X1Y8.CLK
+  Clock network: clk_BUFGP
+--------------------------------------------------------------------------------
+Slack: 15.833ns (period - min period limit)
+  Period: 20.000ns
+  Min period limit: 4.167ns (239.981MHz) (Tmsper_P)
+  Physical resource: u_wave/Mmult_prod_mult0000/CLK
+  Logical resource: u_wave/Mmult_prod_mult0000/CLK
+  Location pin: MULT18X18_X1Y8.CLK
+  Clock network: clk_BUFGP
+--------------------------------------------------------------------------------
+Slack: 16.030ns (period - (min high pulse limit / (high pulse / period)))
+  Period: 20.000ns
+  High pulse: 8.000ns
+  High pulse limit: 1.588ns (Tbpwh)
+  Physical resource: u_ram/Mram_mem/CLKA
+  Logical resource: u_ram/Mram_mem.A/CLKA
+  Location pin: RAMB16_X1Y9.CLKA
+  Clock network: clk_BUFGP
+--------------------------------------------------------------------------------
+
+
+All constraints were met.
+
+
+Data Sheet report:
+-----------------
+All values displayed in nanoseconds (ns)
+
+Clock to Setup on destination clock clk
+---------------+---------+---------+---------+---------+
+               | Src:Rise| Src:Fall| Src:Rise| Src:Fall|
+Source Clock   |Dest:Rise|Dest:Rise|Dest:Fall|Dest:Fall|
+---------------+---------+---------+---------+---------+
+clk            |   19.536|         |         |         |
+---------------+---------+---------+---------+---------+
+
+
+Timing summary:
+---------------
+
+Timing errors: 0  Score: 0  (Setup/Max: 0, Hold: 0)
+
+Constraints cover 280565 paths, 0 nets, and 4127 connections
+
+Design statistics:
+   Minimum period:  19.536ns{1}   (Maximum frequency:  51.188MHz)
+
+
+------------------------------------Footnotes-----------------------------------
+1)  The minimum period statistic assumes all single cycle delays.
+
+Analysis completed Fri Nov 27 01:51:55 2026 
+--------------------------------------------------------------------------------
+
+Trace Settings:
+-------------------------
+Trace Settings 
+
+Peak Memory Usage: 368 MB
+
+
+

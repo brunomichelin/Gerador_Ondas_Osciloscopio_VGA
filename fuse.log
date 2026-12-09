@@ -1,0 +1,26 @@
+Running: /opt/Xilinx/14.7/ISE_DS/ISE/bin/lin64/unwrapped/fuse -intstyle ise -incremental -lib unisims_ver -lib unimacro_ver -lib xilinxcorelib_ver -o /home/ise/Workspace_ISE/Gerador_Ondas_Osciloscopio_VGA/tb_wave_gen_isim_beh.exe -prj /home/ise/Workspace_ISE/Gerador_Ondas_Osciloscopio_VGA/tb_wave_gen_beh.prj work.tb_wave_gen work.glbl 
+ISim P.20131013 (signature 0xfbc00daa)
+Number of CPUs detected in this system: 7
+Turning on mult-threading, number of parallel sub-compilation jobs: 14 
+Determining compilation order of HDL files
+Analyzing Verilog file "/home/ise/Workspace_ISE/Gerador_Ondas_Osciloscopio_VGA/sine_rom.v" into library work
+Analyzing Verilog file "/home/ise/Workspace_ISE/Gerador_Ondas_Osciloscopio_VGA/arb_rom.v" into library work
+Analyzing Verilog file "/home/ise/Workspace_ISE/Gerador_Ondas_Osciloscopio_VGA/wave_gen.v" into library work
+Analyzing Verilog file "/home/ise/Workspace_ISE/Gerador_Ondas_Osciloscopio_VGA/tb_wave_gen.v" into library work
+Analyzing Verilog file "/opt/Xilinx/14.7/ISE_DS/ISE//verilog/src/glbl.v" into library work
+Starting static elaboration
+Completed static elaboration
+Fuse Memory Usage: 96012 KB
+Fuse CPU Usage: 790 ms
+Compiling module sine_rom
+Compiling module arb_rom
+Compiling module wave_gen
+Compiling module tb_wave_gen
+Compiling module glbl
+Time Resolution for simulation is 1ps.
+Waiting for 1 sub-compilation(s) to finish...
+Compiled 5 Verilog Units
+Built simulation executable /home/ise/Workspace_ISE/Gerador_Ondas_Osciloscopio_VGA/tb_wave_gen_isim_beh.exe
+Fuse Memory Usage: 1051188 KB
+Fuse CPU Usage: 1200 ms
+GCC CPU Usage: 2160 ms

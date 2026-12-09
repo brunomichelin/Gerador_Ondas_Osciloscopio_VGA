@@ -1,0 +1,1 @@
+-intstyle "ise" -incremental -lib "unisims_ver" -lib "unimacro_ver" -lib "xilinxcorelib_ver" -o "/home/ise/Workspace_ISE/Gerador_Ondas_Osciloscopio_VGA/tb_wave_gen_isim_beh.exe" -prj "/home/ise/Workspace_ISE/Gerador_Ondas_Osciloscopio_VGA/tb_wave_gen_beh.prj" "work.tb_wave_gen" "work.glbl" 

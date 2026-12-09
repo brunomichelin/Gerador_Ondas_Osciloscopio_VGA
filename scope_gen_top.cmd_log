@@ -1,0 +1,25 @@
+xst -intstyle ise -ifn "/home/ise/Workspace_ISE/Gerador_Ondas_Osciloscopio_VGA/scope_gen_top.xst" -ofn "/home/ise/Workspace_ISE/Gerador_Ondas_Osciloscopio_VGA/scope_gen_top.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc scope_gen_top.ucf -p xc3s500e-fg320-4 scope_gen_top.ngc scope_gen_top.ngd  
+map -intstyle ise -p xc3s500e-fg320-4 -cm area -ir off -pr off -c 100 -o scope_gen_top_map.ncd scope_gen_top.ngd scope_gen_top.pcf 
+par -w -intstyle ise -ol high -t 1 scope_gen_top_map.ncd scope_gen_top.ncd scope_gen_top.pcf 
+trce -intstyle ise -v 3 -s 4 -n 3 -fastpaths -xml scope_gen_top.twx scope_gen_top.ncd -o scope_gen_top.twr scope_gen_top.pcf -ucf scope_gen_top.ucf 
+bitgen -intstyle ise -f scope_gen_top.ut scope_gen_top.ncd 
+xst -intstyle ise -ifn "/home/ise/Workspace_ISE/Gerador_Ondas_Osciloscopio_VGA/scope_gen_top.xst" -ofn "/home/ise/Workspace_ISE/Gerador_Ondas_Osciloscopio_VGA/scope_gen_top.syr" 
+xst -intstyle ise -ifn "/home/ise/Workspace_ISE/Gerador_Ondas_Osciloscopio_VGA/scope_gen_top.xst" -ofn "/home/ise/Workspace_ISE/Gerador_Ondas_Osciloscopio_VGA/scope_gen_top.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc scope_gen_top.ucf -p xc3s500e-fg320-4 scope_gen_top.ngc scope_gen_top.ngd  
+map -intstyle ise -p xc3s500e-fg320-4 -cm area -ir off -pr off -c 100 -o scope_gen_top_map.ncd scope_gen_top.ngd scope_gen_top.pcf 
+par -w -intstyle ise -ol high -t 1 scope_gen_top_map.ncd scope_gen_top.ncd scope_gen_top.pcf 
+trce -intstyle ise -v 3 -s 4 -n 3 -fastpaths -xml scope_gen_top.twx scope_gen_top.ncd -o scope_gen_top.twr scope_gen_top.pcf -ucf scope_gen_top.ucf 
+bitgen -intstyle ise -f scope_gen_top.ut scope_gen_top.ncd 
+xst -intstyle ise -ifn "/home/ise/Workspace_ISE/Gerador_Ondas_Osciloscopio_VGA/scope_gen_top.xst" -ofn "/home/ise/Workspace_ISE/Gerador_Ondas_Osciloscopio_VGA/scope_gen_top.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc scope_gen_top.ucf -p xc3s500e-fg320-4 scope_gen_top.ngc scope_gen_top.ngd  
+map -intstyle ise -p xc3s500e-fg320-4 -cm area -ir off -pr off -c 100 -o scope_gen_top_map.ncd scope_gen_top.ngd scope_gen_top.pcf 
+par -w -intstyle ise -ol high -t 1 scope_gen_top_map.ncd scope_gen_top.ncd scope_gen_top.pcf 
+trce -intstyle ise -v 3 -s 4 -n 3 -fastpaths -xml scope_gen_top.twx scope_gen_top.ncd -o scope_gen_top.twr scope_gen_top.pcf -ucf scope_gen_top.ucf 
+bitgen -intstyle ise -f scope_gen_top.ut scope_gen_top.ncd 
+xst -intstyle ise -ifn "/home/ise/Workspace_ISE/Gerador_Ondas_Osciloscopio_VGA/scope_gen_top.xst" -ofn "/home/ise/Workspace_ISE/Gerador_Ondas_Osciloscopio_VGA/scope_gen_top.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc scope_gen_top.ucf -p xc3s500e-fg320-4 scope_gen_top.ngc scope_gen_top.ngd  
+map -intstyle ise -p xc3s500e-fg320-4 -cm area -ir off -pr off -c 100 -o scope_gen_top_map.ncd scope_gen_top.ngd scope_gen_top.pcf 
+par -w -intstyle ise -ol high -t 1 scope_gen_top_map.ncd scope_gen_top.ncd scope_gen_top.pcf 
+trce -intstyle ise -v 3 -s 4 -n 3 -fastpaths -xml scope_gen_top.twx scope_gen_top.ncd -o scope_gen_top.twr scope_gen_top.pcf -ucf scope_gen_top.ucf 
+bitgen -intstyle ise -f scope_gen_top.ut scope_gen_top.ncd 

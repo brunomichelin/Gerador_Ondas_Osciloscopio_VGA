@@ -1,0 +1,28 @@
+Command line:
+   tb_wave_gen_isim_beh.exe
+     -simmode  gui
+     -simrunnum  0
+     -socket  57971
+
+Thu Nov 26 02:01:10 2026
+
+
+ Elaboration Time: 0.03 sec
+
+ Current Memory Usage: 198.808 Meg
+
+ Total Signals          : 32
+ Total Nets             : 148
+ Total Signal Drivers   : 20
+ Total Blocks           : 6
+ Total Primitive Blocks : 4
+ Total Processes        : 26
+ Total Traceable Variables  : 45
+ Total Scalar Nets and Variables : 745
+
+ Total Simulation Time: 0.19 sec
+
+ Current Memory Usage: 276.406 Meg
+
+Thu Nov 26 02:02:16 2026
+
